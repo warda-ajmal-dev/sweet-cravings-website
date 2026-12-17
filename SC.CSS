@@ -1,0 +1,244 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial;
+    background-color: rgb(237, 174, 185);
+}
+nav{
+    display: flex;
+    justify-content:space-between;
+    padding: 8px 20px;
+    background-color: rgb(230, 126, 143);
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+ul li a{
+    color:black;
+    text-decoration: none;
+    font-size: 18px;
+}
+ul li a:hover{
+    color: dark rgb(196, 115, 128);
+}
+.logo{
+    display: flex;
+    align-items: left;
+    gap: 8px;
+    font-size: 22px;
+    font-weight: bold;
+    padding-top: 5px;
+
+}
+.logo img{
+    width: 40px;
+    height:40px;
+    border: 50%;
+}
+.hero{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin: 0;
+}
+.hero img{
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    object-position: top;
+}
+.hero-text{
+    position: absolute;
+    top: 10%;
+    left: 30px;
+    text-align: left;
+    transform:none;
+    font-size: 22px;
+    padding: 15px;
+    width: 45%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.4;
+}
+.hero p{
+    font-size: 20px;
+    margin-top: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.8;
+}
+.hero-text button{
+    padding: 13px 30px;
+    font-size: 17px;
+    border-radius: 8px;
+    background-color: rgb(228, 109, 129);
+    color: black;
+}
+.hero-tag{
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translate(-50%);
+    padding: 10px 22px;
+    font-size: 22px;
+    white-space: nowrap;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    letter-spacing: 1.5px;
+    font-style: italic;
+    font-weight: bold;
+}
+.top-bar{
+    background-color: black;
+    color: pink;
+    padding: 7px 0;
+    overflow: hidden;
+    font-size: 14px;
+    font-weight: bold;
+}
+.top-bar span{
+    word-spacing: 15px;
+    letter-spacing: 1px;
+    display: inline-block;
+    white-space: nowrap;
+    animation:chal 15s linear infinite;
+}
+@keyframes chal{
+    from {
+        transform: translate(100%);}
+        to {transform: translate(-100%);}
+    }
+    /* OUR MENU SECTION */
+
+.section-title{
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: rgb(196, 115, 128);
+  margin: 50px 0 25px 0;
+  letter-spacing: 2px;
+}
+
+.cakes{
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 10px 20px 50px 20px;
+}
+
+.card{
+  background:rgb(239, 197, 204);
+  width: 280px;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.card img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card p:nth-child(2){
+  font-size: 20px;
+  font-weight: bold;
+  margin: 12px 0 5px 0;
+  color: #333;
+}
+
+.card p:nth-child(3){
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 8px 0;
+}
+
+.card p:nth-child(4){
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(196, 115, 128);
+  margin: 8px 0;
+}
+
+.card button{
+  background: rgb(196, 115, 128);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card button:hover{
+  background: rgb(170, 90, 105);
+}
+/* ABOUT + CONTACT BOX */
+
+.info-box{
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  background:rgb(243, 181, 191);
+  width: 85%;
+  margin: 20px auto 40px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+  flex-wrap: wrap;
+}
+
+.about, .contact{
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+
+.about h2, .contact h2{
+  color: rgb(236, 125, 144);
+  margin-bottom: 12px;
+  font-size: 26px;
+}
+
+.about p, .contact p{
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.whatsapp-btn{
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.whatsapp-btn:hover{
+  background: #1da851;
+}
+
+footer{
+  text-align: center;
+  padding: 20px;
+  background: rgb(196, 115, 128);
+  color: white;
+  font-size: 14px;
+}
+.order-btn{
+  display: inline-block;
+  background: rgb(196, 115, 128);
+  color: white;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
